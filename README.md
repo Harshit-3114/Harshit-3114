@@ -20,7 +20,7 @@ Currently a final-year CS student specializing in **AI/ML engineering** and **fu
 - Building multimodal AI systems, agentic pipelines, and analytics platforms
 - Deep in FastAPI · React/TypeScript · LLMs (Ollama, Gemini, NVIDIA NIM) · Docker/K8s
 - Open to internships now · full-time from 2027
-- [Resume](https://drive.google.com/file/d/1rvjud3ptFL1xZqdugswNdSQKBHb_YRYS/view?usp=sharing)
+- [Resume](https://drive.google.com/file/d/1VjoFFnNqJhm1_u1kuI9RkMrW1UFdaKrq/view?usp=drive_link)
 
 ---
 
@@ -32,13 +32,13 @@ Currently a final-year CS student specializing in **AI/ML engineering** and **fu
 | **[InsightX Analytics](https://github.com/Harshit-3114/insightx-analytics)** | Text-to-SQL engine for payment transaction analysis (two-pass anti-hallucination) | Streamlit · Gemini 2.5 Flash · SQLite |
 | **[Deepfake Detection System](https://github.com/Harshit-3114/deepfake-detection)** | Multimodal deepfake detector (text/image/audio/video) fused into a single probability score | FastAPI · RoBERTa · Xception · Docker Compose |
 | **[GitHub Innovator](https://github.com/Harshit-3114/github-innovator)** | Autonomous agent that discovers, rewrites, tests, and publishes GitHub forks | LangGraph · NVIDIA NIM · MiniMax M2.7 |
-| **[Canit Pulse](https://github.com/Harshit-3114/canit-pulse)** | Multi-tenant social media analytics SaaS with AI-powered PDF reports | FastAPI · Supabase · React/TypeScript |
+| **[SaaS Vending Machine](https://github.com/Harshit-3114/saas-vending-machine)** | IaC system that auto-provisions multi-tenant SaaS environments locally or on AWS | Terraform · Kubernetes · Ansible · AWS |
 
 ---
 
 ## Tech Stack
 
-**AI/ML** — Ollama · HuggingFace · LoRA/QLoRA fine-tuning · FAISS · sentence-transformers · LangGraph · NVIDIA NIM  
+**AI/ML** — Ollama · HuggingFace · LoRA/QLoDA fine-tuning · FAISS · sentence-transformers · LangGraph · NVIDIA NIM  
 **Backend** — FastAPI · Node.js · PostgreSQL · Supabase · SQLite  
 **Frontend** — React · TypeScript · Vite  
 **Infra** — Docker · Kubernetes · Terraform · Red Hat OpenShift · Ansible  
