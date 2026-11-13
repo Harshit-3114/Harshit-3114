@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://harshit-shyamsukhas-portfolio.vercel.app/">Portfolio</a> ·
+  <a href="https://github.com/Harshit-3114/Harshitshyamsukha.github.io">Portfolio source</a> ·
   <a href="https://www.linkedin.com/in/harshit-shyamsukha-512254258/">LinkedIn</a> ·
   <a href="mailto:harshitshyamsukha@gmail.com">Email</a>
 </p>
@@ -28,20 +29,68 @@ Currently a final-year CS student specializing in **AI/ML engineering** and **fu
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[SkillRoute](https://github.com/Harshit-3114/skillroute)** | Proactive bottleneck detection → expert routing → ROI calculator | FastAPI · React 19 · FAISS · Gemini |
-| **[InsightX Analytics](https://github.com/Harshit-3114/insightx-analytics)** | Text-to-SQL engine for payment transaction analysis (two-pass anti-hallucination) | Streamlit · Gemini 2.5 Flash · SQLite |
-| **[Deepfake Detection System](https://github.com/Harshit-3114/deepfake-detection)** | Multimodal deepfake detector (text/image/audio/video) fused into a single probability score | FastAPI · RoBERTa · Xception · Docker Compose |
-| **[GitHub Innovator](https://github.com/Harshit-3114/github-innovator)** | Autonomous agent that discovers, rewrites, tests, and publishes GitHub forks | LangGraph · NVIDIA NIM · MiniMax M2.7 |
-| **[SaaS Vending Machine](https://github.com/Harshit-3114/saas-vending-machine)** | IaC system that auto-provisions multi-tenant SaaS environments locally or on AWS | Terraform · Kubernetes · Ansible · AWS |
+| **[ARGUS](https://github.com/Harshit-3114/ARGUS)** | Multimodal biometric login — Facenet512 face recognition fused with keystroke dynamics, scored with FAR/FRR/EER and gated by a PIN | Python · Facenet512 · Flask · OpenCV |
+| **[GitHub Innovator](https://github.com/Harshit-3114/Github-Innovator)** | Autonomous agent that discovers, rewrites, tests, and publishes GitHub forks with no human in the loop | LangGraph · NVIDIA NIM · MiniMax M2.7 |
+| **[Nexus Matcher](https://github.com/Harshit-3114/nexus-matcher)** | Semantic expert matching over 10,000 synthetic profiles — FAISS vector search with Gemini-written match dossiers | FAISS · Gemini · Streamlit · Python |
+| **[Deepfake Detection](https://github.com/Harshit-3114/Deepfake-Detection)** | Multimodal deepfake detector (text/image/audio/video) fused into a single probability score | FastAPI · RoBERTa · Xception · Docker Compose |
+| **[InsightX](https://github.com/Harshit-3114/InsightX)** | Text-to-SQL engine for payment transaction analysis, with a two-pass anti-hallucination guard | Streamlit · Gemini 2.5 Flash · SQLite |
+| **[TrustFed](https://github.com/vivek797029/TrustFed)** | Federated-learning defence that scores client reputation and down-weights malicious clients in real time | PyTorch · Federated Learning · Jupyter |
+| **[SaaS Vending Machine](https://github.com/Harshit-3114/Saas-Vending-Machine)** | IaC system that auto-provisions multi-tenant SaaS environments locally or on AWS | Terraform · Kubernetes · Ansible · AWS |
+
+---
+
+## All Repositories
+
+Every repository below is public and has a README. The ones under `Harshit-3114` ship under the MIT licence; the collaborations kept on other accounts carry their own terms.
+
+### AI / ML
+
+| Repository | What it does |
+|---|---|
+| [ARGUS](https://github.com/Harshit-3114/ARGUS) | Multimodal biometric login gate — face recognition fused with keystroke dynamics |
+| [Github-Innovator](https://github.com/Harshit-3114/Github-Innovator) | Six-stage LangGraph agent that discovers, rewrites, tests and publishes forks autonomously |
+| [Deepfake-Detection](https://github.com/Harshit-3114/Deepfake-Detection) | Multimodal deepfake detection microservices with a weighted fusion verdict |
+| [ai-ethics-advisor](https://github.com/Harshit-3114/ai-ethics-advisor) | Multi-framework ethical analysis of real-world dilemmas — utilitarian, deontological and virtue ethics |
+| [TrustFed](https://github.com/vivek797029/TrustFed) | Federated-learning defence using Cosine Alignment, Loss Change and Norm Consistency scores |
+| [Cassandra](https://github.com/vivek797029/Cassandra) | CASSANDRA Core — a 12-phase Monte Carlo world model that emits probabilistic forecasts, policy interventions and early-warning indicators, each with an evidence chain |
+| [MEDTRACE](https://github.com/vivek797029/MEDTRACE) | MedTrace FL — fine-tunes LLMs across hospital networks with federated learning and differential privacy, without sharing patient data |
+| [Dynamic-Societal-Friction-Simulator](https://github.com/vivek797029/Dynamic-Societal-Friction-Simulator) | Simulation of societal friction for conflict forecasting |
+| [Misinformation-Detector](https://github.com/vivek797029/Misinformation-Detector) | Flags misinformation in news articles, text and images using AI analysis |
+| [scalar-meta](https://github.com/Harshit-3114/scalar-meta) | OpenEnv LLM benchmark — routes support tickets to the right department across three difficulty tiers |
+| [nexus-matcher](https://github.com/Harshit-3114/nexus-matcher) | FAISS semantic matching over 10,000 expert profiles |
+| [deepseek-harness](https://github.com/Harshit-3114/deepseek-harness) | Fork of the DeepSeek Harness — everything is a plugin |
+
+### Full-Stack / Product
+
+| Repository | What it does |
+|---|---|
+| [Edee](https://github.com/Harshit-3114/Edee) | College application platform — FastAPI, PostgreSQL and Razorpay |
+| [trizen](https://github.com/Harshit-3114/trizen) | Photo-sharing platform for teams — upload, curate, publish PIN-protected galleries |
+| [portfolio-rebalancer](https://github.com/Harshit-3114/portfolio-rebalancer) | Converts broker CSV exports into exact per-account buy/sell trades with cash-isolated rebalancing |
+| [job-agent](https://github.com/Harshit-3114/job-agent) | CLI agent that scrapes listings, tailors your resume per role, renders PDFs and tracks applications |
+| [web-auditor](https://github.com/Harshit-3114/web-auditor) | Full-site CLI auditor — 77 checks across SEO, accessibility, performance, security and duplicate content |
+| [Finance-tracker](https://github.com/Harshit-3114/Finance-tracker) | Personal finance management — sign-up, budgets, income/expense transactions, categories and analytics |
+| [Saas-Vending-Machine](https://github.com/Harshit-3114/Saas-Vending-Machine) | Terraform + Kubernetes + Ansible multi-tenant provisioning, locally on Kind or on AWS |
+| [SDN](https://github.com/Harshit-3114/SDN) | Software-defined networking lab — Mininet, Open vSwitch and a custom Ryu controller speaking OpenFlow 1.3 |
+
+### Websites & Design
+
+| Repository | What it does |
+|---|---|
+| [Harshitshyamsukha.github.io](https://github.com/Harshit-3114/Harshitshyamsukha.github.io) | This portfolio's source — a React app with a live transformer that restyles the site from a style intent |
+| [Dun-DIgital](https://github.com/Harshit-3114/Dun-DIgital) | The agency site for Dun Digital — 19 pages, 8 service lines, 5 case studies, fully static Astro |
+| [SOSP](https://github.com/Harshit-3114/SOSP) | Marketing site for SOS Packaging, an ISO 9001 industrial manufacturer |
+| [prakash-plastics](https://github.com/Harshit-3114/prakash-plastics) | Product catalogue for a plastic household-goods manufacturer — 244 SKUs, 17 categories, full design system |
+| [carboutiqueauto](https://github.com/concealedaaryan/carboutiqueauto) | Crest Automotive Care — Astro site for premium car detailing, PPF, ceramic coatings and monthly care packages, with a FastAPI backend |
 
 ---
 
 ## Tech Stack
 
-**AI/ML** — Ollama · HuggingFace · LoRA/QLoDA fine-tuning · FAISS · sentence-transformers · LangGraph · NVIDIA NIM  
-**Backend** — FastAPI · Node.js · PostgreSQL · Supabase · SQLite  
-**Frontend** — React · TypeScript · Vite  
-**Infra** — Docker · Kubernetes · Terraform · Red Hat OpenShift · Ansible  
+**AI/ML** — Ollama · HuggingFace · LoRA/QLoRA fine-tuning · FAISS · sentence-transformers · LangGraph · NVIDIA NIM · Gemini · Groq
+**Backend** — FastAPI · Node.js · PostgreSQL · Supabase · SQLite · Flask
+**Frontend** — React 19 · TypeScript · Vite · Tailwind CSS · Astro
+**Infra** — Docker · Kubernetes · Terraform · Red Hat OpenShift · Ansible · GitHub Actions
 
 ---
 
