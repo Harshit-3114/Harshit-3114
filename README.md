@@ -33,15 +33,17 @@ Currently a final-year CS student specializing in **AI/ML engineering** and **fu
 | **[GitHub Innovator](https://github.com/Harshit-3114/Github-Innovator)** | Autonomous agent that discovers, rewrites, tests, and publishes GitHub forks with no human in the loop | LangGraph · NVIDIA NIM · MiniMax M2.7 |
 | **[Nexus Matcher](https://github.com/Harshit-3114/nexus-matcher)** | Semantic expert matching over 10,000 synthetic profiles — FAISS vector search with Gemini-written match dossiers | FAISS · Gemini · Streamlit · Python |
 | **[Deepfake Detection](https://github.com/Harshit-3114/Deepfake-Detection)** | Multimodal deepfake detector (text/image/audio/video) fused into a single probability score | FastAPI · RoBERTa · Xception · Docker Compose |
-| **[InsightX](https://github.com/Harshit-3114/InsightX)** | Text-to-SQL engine for payment transaction analysis, with a two-pass anti-hallucination guard | Streamlit · Gemini 2.5 Flash · SQLite |
-| **[TrustFed](https://github.com/vivek797029/TrustFed)** | Federated-learning defence that scores client reputation and down-weights malicious clients in real time | PyTorch · Federated Learning · Jupyter |
+| **[InsightX](https://github.com/Harshit-3114/InsightX)** | Text-to-SQL engine for payment transaction analysis, with a two-pass anti-hallucination guard | Streamlit · NVIDIA NIM · MiniMax M3 · SQLite |
+| **[TrustFed](https://github.com/Harshit-3114/TrustFed)** | Federated-learning defence that scores client reputation and down-weights malicious clients in real time | PyTorch · Federated Learning · Jupyter |
 | **[SaaS Vending Machine](https://github.com/Harshit-3114/Saas-Vending-Machine)** | IaC system that auto-provisions multi-tenant SaaS environments locally or on AWS | Terraform · Kubernetes · Ansible · AWS |
 
 ---
 
 ## All Repositories
 
-Every repository below is public and has a README. The ones under `Harshit-3114` ship under the MIT licence; the collaborations kept on other accounts carry their own terms.
+Every repository below is public, has a README, and ships under the MIT
+licence. The six collaboration repositories are MIT-licensed mirrors under
+`Harshit-3114`; the upstream originals stay untouched on their own accounts.
 
 ### AI / ML
 
@@ -51,11 +53,12 @@ Every repository below is public and has a README. The ones under `Harshit-3114`
 | [Github-Innovator](https://github.com/Harshit-3114/Github-Innovator) | Six-stage LangGraph agent that discovers, rewrites, tests and publishes forks autonomously |
 | [Deepfake-Detection](https://github.com/Harshit-3114/Deepfake-Detection) | Multimodal deepfake detection microservices with a weighted fusion verdict |
 | [ai-ethics-advisor](https://github.com/Harshit-3114/ai-ethics-advisor) | Multi-framework ethical analysis of real-world dilemmas — utilitarian, deontological and virtue ethics |
-| [TrustFed](https://github.com/vivek797029/TrustFed) | Federated-learning defence using Cosine Alignment, Loss Change and Norm Consistency scores |
-| [Cassandra](https://github.com/vivek797029/Cassandra) | CASSANDRA Core — a 12-phase Monte Carlo world model that emits probabilistic forecasts, policy interventions and early-warning indicators, each with an evidence chain |
-| [MEDTRACE](https://github.com/vivek797029/MEDTRACE) | MedTrace FL — fine-tunes LLMs across hospital networks with federated learning and differential privacy, without sharing patient data |
-| [Dynamic-Societal-Friction-Simulator](https://github.com/vivek797029/Dynamic-Societal-Friction-Simulator) | Simulation of societal friction for conflict forecasting |
-| [Misinformation-Detector](https://github.com/vivek797029/Misinformation-Detector) | Flags misinformation in news articles, text and images using AI analysis |
+| [TrustFed](https://github.com/Harshit-3114/TrustFed) | Federated-learning defence using Cosine Alignment, Loss Change and Norm Consistency scores |
+| [Cassandra](https://github.com/Harshit-3114/Cassandra) | CASSANDRA Core — a 12-phase Monte Carlo world model that emits probabilistic forecasts, policy interventions and early-warning indicators, each with an evidence chain |
+| [MEDTRACE](https://github.com/Harshit-3114/MEDTRACE) | MedTrace FL — fine-tunes LLMs across hospital networks with federated learning and differential privacy, without sharing patient data |
+| [Dynamic-Societal-Friction-Simulator](https://github.com/Harshit-3114/Dynamic-Societal-Friction-Simulator) | Simulation of societal friction for conflict forecasting |
+| [Misinformation-Detector](https://github.com/Harshit-3114/Misinformation-Detector) | Flags misinformation in news articles, text and images using AI analysis |
+| [heatwave-predictor](https://github.com/Harshit-3114/heatwave-predictor) | Flask app forecasting heat-wave conditions for 22 Indian cities — severity bands, confidence scores and safety advisories |
 | [scalar-meta](https://github.com/Harshit-3114/scalar-meta) | OpenEnv LLM benchmark — routes support tickets to the right department across three difficulty tiers |
 | [nexus-matcher](https://github.com/Harshit-3114/nexus-matcher) | FAISS semantic matching over 10,000 expert profiles |
 | [deepseek-harness](https://github.com/Harshit-3114/deepseek-harness) | Fork of the DeepSeek Harness — everything is a plugin |
@@ -81,7 +84,8 @@ Every repository below is public and has a README. The ones under `Harshit-3114`
 | [Dun-DIgital](https://github.com/Harshit-3114/Dun-DIgital) | The agency site for Dun Digital — 19 pages, 8 service lines, 5 case studies, fully static Astro |
 | [SOSP](https://github.com/Harshit-3114/SOSP) | Marketing site for SOS Packaging, an ISO 9001 industrial manufacturer |
 | [prakash-plastics](https://github.com/Harshit-3114/prakash-plastics) | Product catalogue for a plastic household-goods manufacturer — 244 SKUs, 17 categories, full design system |
-| [carboutiqueauto](https://github.com/concealedaaryan/carboutiqueauto) | Crest Automotive Care — Astro site for premium car detailing, PPF, ceramic coatings and monthly care packages, with a FastAPI backend |
+| [crest-astro-site](https://github.com/Harshit-3114/crest-astro-site) | Crest Automotive Care — Astro site for premium car detailing, PPF, ceramic coatings and monthly care packages, with a FastAPI backend |
+| [cosmic-calendar](https://github.com/Harshit-3114/cosmic-calendar) | Interactive space app from AstralWeb Innovate 2025 — NASA APOD, a 20-question quiz, a constellation sky chart and an AI space guide |
 
 ---
 
