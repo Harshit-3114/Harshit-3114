@@ -35,6 +35,8 @@ Currently a final-year CS student specializing in **AI/ML engineering** and **fu
 | **[Deepfake Detection](https://github.com/Harshit-3114/Deepfake-Detection)** | Multimodal deepfake detector (text/image/audio/video) fused into a single probability score | FastAPI · RoBERTa · Xception · Docker Compose |
 | **[InsightX](https://github.com/Harshit-3114/InsightX)** | Text-to-SQL engine for payment transaction analysis, with a two-pass anti-hallucination guard | Streamlit · NVIDIA NIM · MiniMax M3 · SQLite |
 | **[TrustFed](https://github.com/Harshit-3114/TrustFed)** | Federated-learning defence that scores client reputation and down-weights malicious clients in real time | PyTorch · Federated Learning · Jupyter |
+| **[TRACE-FL](https://github.com/Harshit-3114/TRACE-FL)** | Federated-learning rule whose leave-f-out influence is computable exactly and bounded in closed form — a joint research project with Vivek | PyTorch · Federated Learning · Jupyter |
+| **[CivicLens](https://github.com/Harshit-3114/civiclens)** | Civic reporting that stops you filing the same problem twice and ranks the queue for officials | Spring Boot 3.5 · Java 21 · React 18 · MySQL |
 | **[SaaS Vending Machine](https://github.com/Harshit-3114/Saas-Vending-Machine)** | IaC system that auto-provisions multi-tenant SaaS environments locally or on AWS | Terraform · Kubernetes · Ansible · AWS |
 
 ---
@@ -44,6 +46,8 @@ Currently a final-year CS student specializing in **AI/ML engineering** and **fu
 Every repository below is public, has a README, and ships under the MIT
 licence. The six collaboration repositories are MIT-licensed mirrors under
 `Harshit-3114`; the upstream originals stay untouched on their own accounts.
+TRACE-FL is joint work with Vivek at SRMIST, published from my account with
+both authors credited.
 
 ### AI / ML
 
@@ -54,6 +58,7 @@ licence. The six collaboration repositories are MIT-licensed mirrors under
 | [Deepfake-Detection](https://github.com/Harshit-3114/Deepfake-Detection) | Multimodal deepfake detection microservices with a weighted fusion verdict |
 | [ai-ethics-advisor](https://github.com/Harshit-3114/ai-ethics-advisor) | Multi-framework ethical analysis of real-world dilemmas — utilitarian, deontological and virtue ethics |
 | [TrustFed](https://github.com/Harshit-3114/TrustFed) | Federated-learning defence using Cosine Alignment, Loss Change and Norm Consistency scores |
+| [TRACE-FL](https://github.com/Harshit-3114/TRACE-FL) | TRACE — a self-referential federated-learning aggregation rule whose leave-f-out influence has an exact certificate and an O(m²) closed form. Joint project with Vivek; the paper is a draft and the evaluation has not been run |
 | [Cassandra](https://github.com/Harshit-3114/Cassandra) | CASSANDRA Core — a 12-phase Monte Carlo world model that emits probabilistic forecasts, policy interventions and early-warning indicators, each with an evidence chain |
 | [MEDTRACE](https://github.com/Harshit-3114/MEDTRACE) | MedTrace FL — fine-tunes LLMs across hospital networks with federated learning and differential privacy, without sharing patient data |
 | [Dynamic-Societal-Friction-Simulator](https://github.com/Harshit-3114/Dynamic-Societal-Friction-Simulator) | Simulation of societal friction for conflict forecasting |
@@ -68,6 +73,8 @@ licence. The six collaboration repositories are MIT-licensed mirrors under
 | Repository | What it does |
 |---|---|
 | [Edee](https://github.com/Harshit-3114/Edee) | College application platform — FastAPI, PostgreSQL and Razorpay |
+| [civiclens](https://github.com/Harshit-3114/civiclens) | Hyperlocal civic issue reporting with a duplicate-detection engine and a transparent priority-triage queue — Spring Boot 3.5, React 18 and MySQL |
+| [InsightX](https://github.com/Harshit-3114/InsightX) | Text-to-SQL analytics engine over payment transactions, on NVIDIA NIM with a two-pass anti-hallucination guard |
 | [trizen](https://github.com/Harshit-3114/trizen) | Photo-sharing platform for teams — upload, curate, publish PIN-protected galleries |
 | [portfolio-rebalancer](https://github.com/Harshit-3114/portfolio-rebalancer) | Converts broker CSV exports into exact per-account buy/sell trades with cash-isolated rebalancing |
 | [job-agent](https://github.com/Harshit-3114/job-agent) | CLI agent that scrapes listings, tailors your resume per role, renders PDFs and tracks applications |
