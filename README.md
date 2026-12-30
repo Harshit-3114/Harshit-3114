@@ -46,7 +46,7 @@ Currently a final-year CS student specializing in **AI/ML engineering** and **fu
 <!-- LATEST-ACTIVITY:START -->
 _Newest pushes across 31 public repos · refreshed 2026-12-30 by automation._
 
-- **[publicity-engine](https://github.com/Harshit-3114/publicity-engine)** — Weekly automation that audits GitHub repos for publicity-readiness and drafts LinkedIn/X/Dev.to posts from… · updated 1m ago
+- **[publicity-engine](https://github.com/Harshit-3114/publicity-engine)** — Weekly automation that audits GitHub repos for publicity-readiness and drafts LinkedIn/X/Dev.to posts from… · updated 2m ago
 - **[SOSP](https://github.com/Harshit-3114/SOSP)** — The website for Shree Om Sai Packaging - sustainable industrial steel packaging for the cable industry. · updated 14h ago
 - **[Harshitshyamsukha.github.io](https://github.com/Harshit-3114/Harshitshyamsukha.github.io)** — Personal portfolio for Harshit Shyamsukha - a React app with a live transformer that restyles the site from… · updated 17d ago
 - **[web-auditor](https://github.com/Harshit-3114/web-auditor)** — Full-site CLI auditor - 77 checks across SEO, UX/accessibility, performance, security and duplicate content,… · updated 29d ago
