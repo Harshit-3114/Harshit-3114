@@ -1,0 +1,48 @@
+name: Update profile
+
+# Keeps the "Latest Activity" section of the profile README fresh:
+# the six most recently pushed repos, regenerated daily from the
+# GitHub API. Commits by GITHUB_TOKEN do not trigger other workflows,
+# so there is no loop to guard against.
+
+on:
+  schedule:
+    # Daily 06:30 UTC
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Refresh Latest Activity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Update the Latest Activity section
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-profile.mjs
+
+      - name: Commit if the section changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "Profile README unchanged."
+          else
+            git commit -m "profile: refresh latest activity"
+            git push
+          fi
