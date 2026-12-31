@@ -44,14 +44,14 @@ Currently a final-year CS student specializing in **AI/ML engineering** and **fu
 ## Latest Activity
 
 <!-- LATEST-ACTIVITY:START -->
-_Newest pushes across 31 public repos · refreshed 2026-12-30 by automation._
+_Newest pushes across 32 public repos · refreshed 2026-12-31 by automation._
 
-- **[publicity-engine](https://github.com/Harshit-3114/publicity-engine)** — Weekly automation that audits GitHub repos for publicity-readiness and drafts LinkedIn/X/Dev.to posts from… · updated 2m ago
-- **[SOSP](https://github.com/Harshit-3114/SOSP)** — The website for Shree Om Sai Packaging - sustainable industrial steel packaging for the cable industry. · updated 14h ago
-- **[Harshitshyamsukha.github.io](https://github.com/Harshit-3114/Harshitshyamsukha.github.io)** — Personal portfolio for Harshit Shyamsukha - a React app with a live transformer that restyles the site from… · updated 17d ago
-- **[web-auditor](https://github.com/Harshit-3114/web-auditor)** — Full-site CLI auditor - 77 checks across SEO, UX/accessibility, performance, security and duplicate content,… · updated 29d ago
-- **[ARGUS](https://github.com/Harshit-3114/ARGUS)** — Multimodal biometric login gate: Facenet512 face recognition fused with keystroke dynamics, FAR/FRR/EER… · updated 29d ago
-- **[heatwave-predictor](https://github.com/Harshit-3114/heatwave-predictor)** — Flask heat wave forecasting app for 22 Indian cities - seasonal model with zone-aware thresholds, severity… · updated 29d ago
+- **[publicity-engine](https://github.com/Harshit-3114/publicity-engine)** — Weekly automation that audits GitHub repos for publicity-readiness and drafts LinkedIn/X/Dev.to posts from… · updated 19h ago
+- **[site-forge](https://github.com/Harshit-3114/site-forge)** — Prompt-to-website builder: describe a business, get a designed, secured, audited static website in one ZIP · updated 19h ago
+- **[SOSP](https://github.com/Harshit-3114/SOSP)** — The website for Shree Om Sai Packaging - sustainable industrial steel packaging for the cable industry. · updated 1d ago
+- **[Harshitshyamsukha.github.io](https://github.com/Harshit-3114/Harshitshyamsukha.github.io)** — Personal portfolio for Harshit Shyamsukha - a React app with a live transformer that restyles the site from… · updated 18d ago
+- **[web-auditor](https://github.com/Harshit-3114/web-auditor)** — Full-site CLI auditor - 77 checks across SEO, UX/accessibility, performance, security and duplicate content,… · updated 1mo ago
+- **[ARGUS](https://github.com/Harshit-3114/ARGUS)** — Multimodal biometric login gate: Facenet512 face recognition fused with keystroke dynamics, FAR/FRR/EER… · updated 1mo ago
 <!-- LATEST-ACTIVITY:END -->
 
 ---
