@@ -44,12 +44,12 @@ Currently a final-year CS student specializing in **AI/ML engineering** and **fu
 ## Latest Activity
 
 <!-- LATEST-ACTIVITY:START -->
-_Newest pushes across 32 public repos · refreshed 2027-01-01 by automation._
+_Newest pushes across 32 public repos · refreshed 2027-01-02 by automation._
 
-- **[publicity-engine](https://github.com/Harshit-3114/publicity-engine)** — Weekly automation that audits GitHub repos for publicity-readiness and drafts LinkedIn/X/Dev.to posts from… · updated 1d ago
-- **[site-forge](https://github.com/Harshit-3114/site-forge)** — Prompt-to-website builder: describe a business, get a designed, secured, audited static website in one ZIP · updated 1d ago
-- **[SOSP](https://github.com/Harshit-3114/SOSP)** — The website for Shree Om Sai Packaging - sustainable industrial steel packaging for the cable industry. · updated 2d ago
-- **[Harshitshyamsukha.github.io](https://github.com/Harshit-3114/Harshitshyamsukha.github.io)** — Personal portfolio for Harshit Shyamsukha - a React app with a live transformer that restyles the site from… · updated 19d ago
+- **[publicity-engine](https://github.com/Harshit-3114/publicity-engine)** — Weekly automation that audits GitHub repos for publicity-readiness and drafts LinkedIn/X/Dev.to posts from… · updated 5h ago
+- **[site-forge](https://github.com/Harshit-3114/site-forge)** — Prompt-to-website builder: describe a business, get a designed, secured, audited static website in one ZIP · updated 5h ago
+- **[SOSP](https://github.com/Harshit-3114/SOSP)** — The website for Shree Om Sai Packaging - sustainable industrial steel packaging for the cable industry. · updated 3d ago
+- **[Harshitshyamsukha.github.io](https://github.com/Harshit-3114/Harshitshyamsukha.github.io)** — Personal portfolio for Harshit Shyamsukha - a React app with a live transformer that restyles the site from… · updated 20d ago
 - **[web-auditor](https://github.com/Harshit-3114/web-auditor)** — Full-site CLI auditor - 77 checks across SEO, UX/accessibility, performance, security and duplicate content,… · updated 1mo ago
 - **[ARGUS](https://github.com/Harshit-3114/ARGUS)** — Multimodal biometric login gate: Facenet512 face recognition fused with keystroke dynamics, FAR/FRR/EER… · updated 1mo ago
 <!-- LATEST-ACTIVITY:END -->
